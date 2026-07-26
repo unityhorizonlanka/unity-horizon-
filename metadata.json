@@ -1,0 +1,6 @@
+{
+  "name": "Unity Horizon Lanka",
+  "description": "Sustainable & Inclusive Luxury Travel in Paradise. Expertly curated private tours, custom trip planning, and 24/7 concierge service in Sri Lanka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
